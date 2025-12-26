@@ -1,0 +1,5 @@
+parameter,lower,initial,upper
+rsas,0.000003,0.003,3
+csas,0.00008,0.08,80
+lsas,0.000000062,0.000062,0.062
+emax,0.1,1,2.5

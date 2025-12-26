@@ -1,0 +1,4 @@
+﻿parameter,lower,initial,upper
+rsa,0,1,5
+csa,0,1,5
+emax,0,2.5,5

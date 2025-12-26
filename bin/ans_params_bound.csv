@@ -1,0 +1,10 @@
+parameter,lower,initial,upper
+g_alpha_r,-0.5,-0.05,-0.005
+g_alpha_v,5,31,100
+g_beta_hr,2,11,40
+g_beta_l,0.001,0.007,0.05
+g_beta_r,0.005,0.022,0.08
+g_para_hr,2,11,40
+alpha_tone,0,0.5,1
+beta_tone,0,0.5,1
+a_setpoint,60,90,120
